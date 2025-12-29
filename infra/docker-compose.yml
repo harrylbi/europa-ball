@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  chromadb:
+    image: chromadb/chroma:0.4.24
+    container_name: football-chromadb
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./chroma:/chroma/chroma
+    environment:
+      - IS_PERSISTENT=TRUE
+      - ANONYMIZED_TELEMETRY=FALSE
+    networks:
+      - football-network
+
+networks:
+  football-network:
+    driver: bridge

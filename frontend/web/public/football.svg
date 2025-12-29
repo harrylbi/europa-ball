@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="ballGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Main circle -->
+  <circle cx="50" cy="50" r="45" fill="url(#ballGradient)" stroke="#fff" stroke-width="2"/>
+  
+  <!-- Pentagon pattern -->
+  <path d="M50,15 L35,25 L40,42 L60,42 L65,25 Z" fill="#fff" opacity="0.9"/>
+  <path d="M35,25 L15,30 L20,48 L40,42 Z" fill="#fff" opacity="0.7"/>
+  <path d="M65,25 L85,30 L80,48 L60,42 Z" fill="#fff" opacity="0.7"/>
+  <path d="M20,48 L18,68 L35,75 L40,58 Z" fill="#fff" opacity="0.6"/>
+  <path d="M80,48 L82,68 L65,75 L60,58 Z" fill="#fff" opacity="0.6"/>
+  <path d="M35,75 L50,85 L65,75 L60,58 L40,58 Z" fill="#fff" opacity="0.8"/>
+</svg>
